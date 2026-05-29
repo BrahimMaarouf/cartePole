@@ -1,6 +1,8 @@
 stable-baselines3[extra]
 gymnasium
+gymnasium[other]
 matplotlib
 imageio
 imageio-ffmpeg
 numpy
+moviepy
